@@ -5,7 +5,10 @@
 How well can you estimate a power spectrum from N samples, and what does each classical method trade away?
 Each estimator below is written from its definition (`spectral/estimators.py`), and each derived property is checked by Monte Carlo (`tests/`).
 
-Run: `pip install numpy scipy pytest` then `pytest -q` (about 10 s).
+Every result is implemented twice, independently, in MATLAB and in Python, and both are checked against the derivation.
+
+- **MATLAB** (base MATLAB, no toolboxes): `cd matlab` then `check_spectral`.
+- **Python**: `pip install numpy scipy pytest` then `pytest -q` (about 10 s).
 
 ## 1. The periodogram is unbiased for white noise but not consistent
 
