@@ -1,6 +1,6 @@
 # spectral-estimation
 
-[![checks](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml)
+[![checks](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416853.svg)](https://doi.org/10.5281/zenodo.25416853)
 
 How well can you estimate a power spectrum from N samples, and what does each classical method trade away?
 Each estimator below is written from its definition (`spectral/estimators.py`), and each derived property is checked by Monte Carlo (`tests/`).
