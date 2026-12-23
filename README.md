@@ -3,12 +3,21 @@
 [![checks](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/spectral-estimation/actions/workflows/checks.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416853.svg)](https://doi.org/10.5281/zenodo.25416853)
 
 How well can you estimate a power spectrum from N samples, and what does each classical method trade away?
-Each estimator below is written from its definition (`spectral/estimators.py`), and each derived property is checked by Monte Carlo (`tests/`).
+Each estimator below is written from its definition (`spectral_est/estimators.py`), and each derived property is checked by Monte Carlo (`tests/`).
 
 Every result is implemented twice, independently, in MATLAB and in Python, and both are checked against the derivation.
 
 - **MATLAB** (base MATLAB, no toolboxes): `cd matlab` then `check_spectral`.
 - **Python**: `pip install numpy scipy pytest` then `pytest -q` (about 10 s).
+
+
+## Install
+
+```
+pip install git+https://github.com/VedaMahi321/spectral-estimation
+```
+
+Then `import spectral_est`. To run the tests from a clone: `pip install -e .[test]` and `python -m pytest`.
 
 ## 1. The periodogram is unbiased for white noise but not consistent
 

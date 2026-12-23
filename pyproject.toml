@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectral-estimation"
+version = "1.0.1"
+description = "Periodogram, Welch, Blackman-Tukey, Yule-Walker, Burg and Capon with derived bias and variance"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Veda Prakash Mohanarangan"}]
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/VedaMahi321/spectral-estimation"
+
+[tool.setuptools.packages.find]
+include = ["spectral_est*"]

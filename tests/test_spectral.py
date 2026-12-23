@@ -2,7 +2,7 @@
 import numpy as np
 from scipy import signal
 
-from spectral import estimators as se
+from spectral_est import estimators as se
 
 RNG = np.random.default_rng(11)
 
